@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/
+runs/
+logs/
+scripts/deploy_models_hugging_face.sh
